@@ -25,7 +25,17 @@ def nc_range(lengthvalue, startvalue=None, stepvalue=None):
 
 
 
-print(nc_range(5 , 2, 2))
+def test_nc_range_one_variable():
+
+    assert nc_range(5) == [0,1,2,3,4]
+
+def test_nc_range_two_variable():
+
+    assert nc_range(5 , 2) == [2,3,4,5,6]
+
+def test_nc_range_three_variables():
+
+    assert nc_range(5 ,2 , 2) == [2,4,6,8,10]
 
 
 
